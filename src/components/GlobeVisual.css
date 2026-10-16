@@ -1,0 +1,140 @@
+/* Pure CSS 3D Orbital Travel Compass Visual */
+.travel-globe-3d-wrap {
+  position: relative;
+  width: 240px;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1000px;
+  margin: 0 auto;
+}
+
+.globe-ambient-light {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(139, 124, 255, 0.25) 0%, rgba(183, 243, 107, 0.1) 60%, transparent 80%);
+  filter: blur(24px);
+  pointer-events: none;
+}
+
+.globe-3d-stage {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  transform-style: preserve-3d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: floatSlow 8s ease-in-out infinite alternate;
+}
+
+@keyframes floatSlow {
+  0% { transform: translateY(-4px) rotateX(15deg); }
+  100% { transform: translateY(4px) rotateX(25deg); }
+}
+
+.globe-core {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #19212D 0%, #080A0F 85%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 0 20px rgba(183, 243, 107, 0.15), inset 0 0 10px rgba(139, 124, 255, 0.3);
+}
+
+.globe-ring {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 1px dashed rgba(255, 255, 255, 0.15);
+  transform-style: preserve-3d;
+  pointer-events: none;
+}
+
+.ring-equator {
+  border-color: rgba(183, 243, 107, 0.4);
+  animation: rotateEquator 22s linear infinite;
+}
+
+.ring-tilted-1 {
+  border-color: rgba(139, 124, 255, 0.4);
+  transform: rotateX(65deg) rotateY(25deg);
+  animation: rotateTilted1 28s linear infinite;
+}
+
+.ring-tilted-2 {
+  border-color: rgba(115, 215, 245, 0.35);
+  transform: rotateX(-55deg) rotateY(45deg);
+  animation: rotateTilted2 34s linear infinite;
+}
+
+@keyframes rotateEquator {
+  from { transform: rotateZ(0deg) rotateX(60deg); }
+  to { transform: rotateZ(360deg) rotateX(60deg); }
+}
+
+@keyframes rotateTilted1 {
+  from { transform: rotateX(65deg) rotateY(25deg) rotateZ(0deg); }
+  to { transform: rotateX(65deg) rotateY(25deg) rotateZ(360deg); }
+}
+
+@keyframes rotateTilted2 {
+  from { transform: rotateX(-55deg) rotateY(45deg) rotateZ(0deg); }
+  to { transform: rotateX(-55deg) rotateY(45deg) rotateZ(-360deg); }
+}
+
+.orbital-node {
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-default);
+  color: var(--color-accent-lime);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 600;
+  padding: 1px 4px;
+  border-radius: 3px;
+  box-shadow: 0 0 6px var(--color-accent-lime-glow);
+}
+
+.node-2 {
+  color: var(--color-accent-violet);
+  box-shadow: 0 0 6px var(--color-accent-violet-glow);
+}
+
+.node-3 {
+  color: var(--color-accent-blue);
+  box-shadow: 0 0 6px var(--color-accent-blue-glow);
+}
+
+.globe-radar-pulse {
+  position: absolute;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 1px solid rgba(183, 243, 107, 0.5);
+  animation: radarPulse 3s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+  pointer-events: none;
+}
+
+@keyframes radarPulse {
+  0% { transform: scale(0.6); opacity: 0.8; }
+  100% { transform: scale(1.6); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .globe-3d-stage,
+  .ring-equator,
+  .ring-tilted-1,
+  .ring-tilted-2,
+  .globe-radar-pulse {
+    animation: none !important;
+  }
+}

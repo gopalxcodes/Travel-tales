@@ -1,0 +1,147 @@
+/* TravelTales Minimalist Dark Packing Checklist Styles */
+.checklist-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.checklist-header {
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  padding: var(--space-5) var(--space-6);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.checklist-title {
+  font-size: 1.25rem;
+  color: var(--color-text-primary);
+  letter-spacing: -0.02em;
+}
+
+.checklist-count {
+  font-size: 0.8rem;
+  font-family: var(--font-mono);
+  color: var(--color-accent-lime);
+  font-weight: 600;
+}
+
+.checklist-progress-bar-wrap {
+  width: 200px;
+  height: 8px;
+  background: var(--color-bg-secondary);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  border: 1px solid var(--color-border-subtle);
+}
+
+.checklist-progress-bar {
+  height: 100%;
+  background: var(--color-accent-lime);
+  border-radius: var(--radius-full);
+  transition: width var(--transition-normal);
+}
+
+.checklist-add-form {
+  display: flex;
+  gap: var(--space-3);
+  background: var(--color-surface-elevated);
+  padding: var(--space-4);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.checklist-cat-select {
+  max-width: 160px;
+}
+
+.checklist-groups-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.checklist-group-card {
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+}
+
+.checklist-group-title {
+  font-size: 0.82rem;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-accent-violet);
+  margin-bottom: var(--space-3);
+}
+
+.checklist-items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-2);
+}
+
+.checklist-item-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 0.5rem 0.8rem;
+  border-radius: var(--radius-xs);
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-subtle);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.checklist-item-row:hover {
+  background: var(--color-surface-hover);
+  border-color: var(--color-border-default);
+}
+
+.checklist-checkbox {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-accent-lime);
+  cursor: pointer;
+}
+
+.checklist-item-text {
+  font-size: 0.88rem;
+  color: var(--color-text-primary);
+  flex: 1;
+}
+
+.checklist-item-row.completed .checklist-item-text {
+  text-decoration: line-through;
+  color: var(--color-text-muted);
+}
+
+.checklist-delete-btn {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  opacity: 0.6;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.checklist-delete-btn:hover {
+  opacity: 1;
+  color: var(--color-status-error);
+}
+
+@media (max-width: 640px) {
+  .checklist-add-form {
+    flex-direction: column;
+  }
+  .checklist-cat-select {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,275 @@
+/* TravelTales Cinematic Hero - Matching Visual Reference */
+.hero-section {
+  position: relative;
+  min-height: 82vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-16) 0 var(--space-12) 0;
+  overflow: hidden;
+  color: #FFFFFF;
+}
+
+.hero-background-media {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background-color: #0B0F19;
+}
+
+.hero-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  transform: scale(1.02);
+  filter: brightness(0.8) contrast(1.08);
+}
+
+.hero-fallback-bg {
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 50% 20%, #1A2333 0%, #0B0F19 80%);
+}
+
+.hero-gradient-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 15, 25, 0.45) 0%,
+    rgba(11, 15, 25, 0.55) 60%,
+    rgba(11, 15, 25, 0.85) 88%,
+    #F8FAFC 100%
+  );
+}
+
+.hero-ambient-glow {
+  position: absolute;
+  top: 20%;
+  left: 30%;
+  width: 600px;
+  height: 350px;
+  background: radial-gradient(circle, rgba(183, 243, 107, 0.08) 0%, rgba(196, 181, 253, 0.05) 50%, transparent 70%);
+  filter: blur(90px);
+  pointer-events: none;
+}
+
+.hero-container {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  align-items: flex-end;
+  gap: var(--space-8);
+  width: 100%;
+}
+
+/* Left Content Column */
+.hero-content-col {
+  text-align: left;
+}
+
+.hero-kicker-text {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: #94A3B8;
+  text-transform: uppercase;
+  margin-bottom: var(--space-4);
+  font-family: var(--font-body);
+}
+
+.hero-headline {
+  font-family: var(--font-heading);
+  font-size: clamp(2.8rem, 4.6vw, 4.2rem);
+  font-weight: 800;
+  line-height: 1.08;
+  color: #FFFFFF;
+  letter-spacing: -0.035em;
+  margin-bottom: var(--space-4);
+}
+
+.hero-highlight-lime {
+  color: #B7F36B;
+}
+
+.hero-highlight-lavender {
+  color: #C4B5FD;
+}
+
+.hero-subheading {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.86);
+  max-width: 580px;
+  line-height: 1.6;
+  margin-bottom: var(--space-6);
+}
+
+/* Reference White Pill Search Bar */
+.hero-white-search-bar {
+  display: flex;
+  align-items: center;
+  background: #FFFFFF;
+  border-radius: var(--radius-full);
+  padding: 0.4rem 0.45rem 0.4rem 1.4rem;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+  max-width: 560px;
+  width: 100%;
+  margin-bottom: var(--space-6);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.hero-white-search-bar:focus-within {
+  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45), 0 0 0 3px rgba(183, 243, 107, 0.6);
+  transform: translateY(-2px);
+}
+
+.hero-search-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font-size: 0.95rem;
+  color: #0F172A;
+  outline: none;
+  font-family: var(--font-body);
+}
+
+.hero-search-input::placeholder {
+  color: #94A3B8;
+}
+
+.hero-search-circle-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #B7F36B;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  box-shadow: 0 2px 8px rgba(183, 243, 107, 0.4);
+}
+
+.hero-search-circle-btn:hover {
+  background: #A3E635;
+  transform: scale(1.06);
+}
+
+/* Category Pills Row */
+.hero-category-pills-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.hero-cat-pill {
+  background: rgba(13, 17, 29, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: var(--radius-full);
+  padding: 0.42rem 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: #F1F5F9;
+  font-size: 0.82rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.hero-cat-pill:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.cat-pill-icon {
+  font-size: 0.95rem;
+}
+
+/* Right Floating Column */
+.hero-floating-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: var(--space-6);
+  padding-bottom: var(--space-4);
+}
+
+.hero-script-watermark {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: rgba(255, 255, 255, 0.92);
+  text-align: right;
+  text-shadow: 0 4px 16px rgba(0, 0, 0, 0.65);
+  letter-spacing: -0.01em;
+}
+
+.hero-script-watermark span {
+  font-size: 1.85rem;
+  opacity: 0.95;
+}
+
+.hero-video-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: rgba(13, 17, 29, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  padding: 0.55rem 1.2rem;
+  border-radius: var(--radius-full);
+  color: #FFFFFF;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.hero-video-pill-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.4);
+  transform: translateY(-2px);
+}
+
+.video-play-circle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  color: #0B0F19;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.68rem;
+  padding-left: 2px;
+}
+
+@media (max-width: 900px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    text-align: left;
+  }
+
+  .hero-floating-col {
+    align-items: flex-start;
+    margin-top: var(--space-4);
+  }
+
+  .hero-script-watermark {
+    text-align: left;
+    font-size: 1.6rem;
+  }
+}

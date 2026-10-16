@@ -1,0 +1,199 @@
+/* TravelTales Minimalist Dark Saved Trips & Favorites Page Styles */
+.saved-page {
+  padding-top: var(--space-8);
+  padding-bottom: var(--space-20);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.saved-page-header {
+  margin-bottom: var(--space-2);
+}
+
+.saved-page-title {
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-2);
+  letter-spacing: -0.03em;
+}
+
+.saved-page-subtitle {
+  color: var(--color-text-secondary);
+  font-size: 0.98rem;
+}
+
+.saved-tabs-bar {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  border-bottom: 1px solid var(--color-border-subtle);
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.saved-tab-btn {
+  padding: 0.75rem 1.4rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+  border-bottom: 2px solid transparent;
+  transition: all var(--transition-fast);
+  background: transparent;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.saved-tab-btn:hover {
+  color: var(--color-text-primary);
+}
+
+.saved-tab-btn.active {
+  color: var(--color-text-primary);
+  font-weight: 600;
+  border-bottom-color: var(--color-accent-lime);
+  background: rgba(183, 243, 107, 0.04);
+  border-radius: var(--radius-xs) var(--radius-xs) 0 0;
+}
+
+.saved-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+/* Saved Trip Cards Grid */
+.saved-trips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--space-6);
+}
+
+.saved-trip-card {
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  transition: all var(--transition-normal);
+}
+
+.saved-trip-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-border-default);
+}
+
+.saved-trip-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.saved-trip-title-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.saved-trip-name {
+  font-size: 1.2rem;
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+.saved-trip-cities {
+  font-size: 0.82rem;
+  color: var(--color-accent-blue);
+  font-family: var(--font-mono);
+}
+
+.saved-trip-meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.78rem;
+  font-family: var(--font-mono);
+  color: var(--color-text-muted);
+  background: var(--color-bg-secondary);
+  padding: 0.45rem 0.75rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.saved-trip-meta-row strong {
+  color: var(--color-accent-lime);
+}
+
+.saved-trip-actions {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin-top: auto;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+/* Booking Request Card */
+.booking-request-card {
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.booking-ref-badge {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--color-accent-blue);
+  background: var(--color-accent-blue-dim);
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-xs);
+  display: inline-block;
+}
+
+.booking-demo-tag {
+  font-size: 0.72rem;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--color-status-warning);
+  background: var(--color-status-warning-dim);
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid rgba(251, 191, 36, 0.25);
+}
+
+/* Empty States */
+.saved-empty-box {
+  text-align: center;
+  padding: var(--space-16) var(--space-4);
+  background: var(--color-surface-elevated);
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--color-border-default);
+}
+
+.saved-empty-icon {
+  font-size: 2.5rem;
+  margin-bottom: var(--space-2);
+  color: var(--color-text-muted);
+}
+
+.saved-empty-title {
+  font-size: 1.3rem;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-2);
+}
+
+.saved-empty-desc {
+  font-size: 0.92rem;
+  color: var(--color-text-secondary);
+  max-width: 440px;
+  margin: 0 auto var(--space-6) auto;
+}

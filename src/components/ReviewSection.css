@@ -1,0 +1,195 @@
+/* TravelTales Minimalist Dark Review Section Styles */
+.review-section-container {
+  margin-top: var(--space-8);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.review-header-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+
+.review-heading {
+  font-size: 1.15rem;
+  color: var(--color-text-primary);
+  letter-spacing: -0.02em;
+}
+
+.review-demo-disclaimer {
+  font-size: 0.76rem;
+  font-family: var(--font-mono);
+  color: var(--color-text-muted);
+  display: block;
+  margin-top: 2px;
+}
+
+.review-form-card {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-subtle);
+  padding: var(--space-4);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-6);
+}
+
+.review-form-title {
+  font-size: 0.92rem;
+  font-family: var(--font-mono);
+  margin-bottom: var(--space-3);
+  color: var(--color-text-primary);
+}
+
+.review-error-banner {
+  background: var(--color-status-error-dim);
+  border: 1px solid rgba(248, 113, 113, 0.3);
+  color: var(--color-status-error);
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--radius-xs);
+  font-size: 0.82rem;
+  font-family: var(--font-mono);
+  margin-bottom: var(--space-3);
+}
+
+.review-rating-selector {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.rating-label {
+  font-size: 0.82rem;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.star-buttons-row {
+  display: flex;
+  gap: 3px;
+}
+
+.star-select-btn {
+  font-size: 1.35rem;
+  color: #3E4D63;
+  line-height: 1;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: transform var(--transition-fast), color var(--transition-fast);
+}
+
+.star-select-btn:hover,
+.star-select-btn.active {
+  color: #FBBF24;
+  transform: scale(1.15);
+}
+
+.star-rating-count {
+  font-size: 0.78rem;
+  font-family: var(--font-mono);
+  color: var(--color-text-muted);
+}
+
+.char-count {
+  font-size: 0.74rem;
+  font-family: var(--font-mono);
+  color: var(--color-text-muted);
+  text-align: right;
+  margin-top: 2px;
+}
+
+/* Reviews List */
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.review-item-card {
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-xs);
+  padding: var(--space-4);
+}
+
+.review-item-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.review-author-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.review-author-name {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--color-text-primary);
+}
+
+.review-stars {
+  color: #FBBF24;
+  font-size: 0.92rem;
+  letter-spacing: 1px;
+}
+
+.review-date {
+  font-size: 0.76rem;
+  font-family: var(--font-mono);
+  color: var(--color-text-muted);
+}
+
+.review-tag-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.badge-local {
+  background: var(--color-accent-lime-dim);
+  color: var(--color-accent-lime);
+  border: 1px solid rgba(183, 243, 107, 0.3);
+  font-size: 0.7rem;
+  font-family: var(--font-mono);
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-xs);
+}
+
+.badge-demo {
+  background: var(--color-status-warning-dim);
+  color: var(--color-status-warning);
+  border: 1px solid rgba(251, 191, 36, 0.25);
+  font-size: 0.7rem;
+  font-family: var(--font-mono);
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-xs);
+}
+
+.delete-review-btn {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: opacity var(--transition-fast);
+}
+
+.delete-review-btn:hover {
+  color: var(--color-status-error);
+}
+
+.review-comment-text {
+  font-size: 0.86rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}

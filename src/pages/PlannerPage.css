@@ -1,0 +1,341 @@
+/* TravelTales Trip Planner Styles - Matching Visual Reference Panel 4 */
+.planner-page {
+  padding-top: var(--space-6);
+  padding-bottom: var(--space-20);
+}
+
+/* Header */
+.planner-top-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.planner-page-title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.8rem, 2.5vw, 2.2rem);
+  font-weight: 800;
+  color: #FFFFFF;
+  margin: 0 0 4px 0;
+  letter-spacing: -0.03em;
+}
+
+.planner-page-subtitle {
+  color: var(--color-text-secondary);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.planner-header-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.planner-lime-save-btn {
+  background: #B7F36B;
+  color: #0B0F19;
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 0.55rem 1.25rem;
+  border-radius: var(--radius-full);
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  box-shadow: 0 4px 14px rgba(183, 243, 107, 0.4);
+}
+
+.planner-lime-save-btn:hover {
+  background: #A3E635;
+  transform: translateY(-1px);
+}
+
+.planner-glass-export-btn {
+  background: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  font-weight: 500;
+  font-size: 0.88rem;
+  padding: 0.55rem 1.2rem;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  transition: all var(--transition-fast);
+}
+
+.planner-glass-export-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+}
+
+.date-error-banner {
+  background: rgba(239, 68, 68, 0.15);
+  border: 1px solid rgba(239, 68, 68, 0.35);
+  color: #FCA5A5;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-5);
+  font-size: 0.86rem;
+}
+
+/* Two-Column Layout */
+.planner-two-col-layout {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+/* Left White Workspace Card */
+.planner-white-panel {
+  background: #FFFFFF;
+  border-radius: 18px;
+  padding: 1.6rem;
+  color: #0F172A;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  border: 1px solid #E2E8F0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Pill Navigation Tabs matching Reference */
+.planner-nav-pills {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.35rem;
+}
+
+.nav-pill-btn {
+  background: #F1F5F9;
+  border: 1px solid #E2E8F0;
+  border-radius: var(--radius-full);
+  padding: 0.42rem 1rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #475569;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.nav-pill-btn:hover {
+  background: #E2E8F0;
+  color: #0F172A;
+}
+
+.nav-pill-btn.active {
+  background: #B7F36B;
+  color: #0B0F19;
+  border-color: #B7F36B;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(183, 243, 107, 0.4);
+}
+
+/* Form Fields */
+.planner-form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.form-field-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #475569;
+  margin-bottom: 0.35rem;
+  display: block;
+}
+
+.planner-input-field {
+  width: 100%;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  padding: 0.6rem 0.85rem;
+  font-size: 0.9rem;
+  color: #0F172A;
+  background: #FFFFFF;
+  outline: none;
+  transition: all var(--transition-fast);
+}
+
+.planner-input-field:focus {
+  border-color: #0F172A;
+  box-shadow: 0 0 0 2px rgba(15, 23, 42, 0.08);
+}
+
+/* 3-Column Row for Dates & Travellers */
+.planner-3col-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+}
+
+.stepper-control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  padding: 0.25rem 0.5rem;
+  height: 40px;
+  background: #FFFFFF;
+}
+
+.stepper-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: #F1F5F9;
+  border: none;
+  font-size: 1.1rem;
+  color: #0F172A;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: background var(--transition-fast);
+}
+
+.stepper-btn:hover:not(:disabled) {
+  background: #E2E8F0;
+}
+
+.stepper-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.stepper-val {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #0F172A;
+  font-family: var(--font-mono);
+}
+
+/* Destinations Chips Row */
+.destinations-chips-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.ref-dest-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: #F1F5F9;
+  border: 1px solid #CBD5E1;
+  border-radius: var(--radius-full);
+  padding: 0.35rem 0.8rem;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: #0F172A;
+}
+
+.ref-chip-close {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  color: #64748B;
+  font-size: 0.75rem;
+  padding: 0;
+}
+
+.ref-chip-close:hover {
+  color: #EF4444;
+}
+
+.ref-add-dest-select {
+  display: inline-flex;
+  align-items: center;
+  border: 1px dashed #94A3B8;
+  border-radius: var(--radius-full);
+  padding: 0.35rem 0.8rem;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: #0F172A;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* Workspace details overview */
+.details-stat-banner {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.stat-pill {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-num {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #0F172A;
+}
+
+.stat-desc {
+  font-size: 0.75rem;
+  color: #64748B;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 2px;
+}
+
+.details-prompt-box {
+  background: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  padding: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.prompt-text {
+  font-size: 0.88rem;
+  color: #334155;
+  line-height: 1.5;
+  flex: 1;
+}
+
+/* Right Column Panel */
+.planner-right-panel {
+  position: sticky;
+  top: 90px;
+}
+
+@media (max-width: 950px) {
+  .planner-two-col-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .planner-3col-row {
+    grid-template-columns: 1fr;
+  }
+
+  .planner-right-panel {
+    position: static;
+  }
+}

@@ -1,0 +1,367 @@
+/* TravelTales Minimalist Dark Family Planner Styles */
+.family-planner-card {
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.family-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  border-bottom: 1px solid var(--color-border-subtle);
+  padding-bottom: var(--space-4);
+}
+
+.family-title {
+  font-size: 1.25rem;
+  color: var(--color-text-primary);
+  letter-spacing: -0.02em;
+}
+
+.family-sub {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+/* How It Works Box */
+.how-it-works-box {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-subtle);
+  padding: var(--space-4);
+  border-radius: var(--radius-sm);
+}
+
+.how-it-works-title {
+  font-size: 0.88rem;
+  font-family: var(--font-mono);
+  color: var(--color-accent-violet);
+  margin-bottom: var(--space-2);
+}
+
+.how-it-works-desc {
+  font-size: 0.84rem;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-3);
+}
+
+.rules-list {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  padding-left: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+/* Form Grid */
+.family-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space-5);
+}
+
+.pref-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.pref-label {
+  font-size: 0.84rem;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.toggle-btn-group {
+  display: flex;
+  gap: var(--space-2);
+}
+
+.toggle-option-btn {
+  flex: 1;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-xs);
+  font-size: 0.84rem;
+  font-weight: 500;
+  background: var(--color-bg-secondary);
+  color: var(--color-text-secondary);
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.toggle-option-btn:hover {
+  background: var(--color-surface-hover);
+  color: var(--color-text-primary);
+}
+
+.toggle-option-btn.active {
+  background: var(--color-accent-lime);
+  color: var(--color-text-inverse);
+  border-color: var(--color-accent-lime);
+  font-weight: 600;
+}
+
+.age-bands-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-1);
+}
+
+.tiny-label {
+  font-size: 0.74rem;
+  font-family: var(--font-mono);
+  color: var(--color-text-muted);
+}
+
+.chip-toggle {
+  font-size: 0.76rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--color-border-subtle);
+  background: var(--color-bg-secondary);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.chip-toggle.active {
+  background: var(--color-accent-violet);
+  color: #FFFFFF;
+  border-color: var(--color-accent-violet);
+}
+
+.accessibility-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+/* Interests Selection */
+.interests-selection-box {
+  background: var(--color-bg-secondary);
+  padding: var(--space-4);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-subtle);
+}
+
+.interests-chips-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-2);
+}
+
+.interest-chip {
+  padding: 0.3rem 0.75rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--color-border-subtle);
+  background: var(--color-surface-elevated);
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  text-transform: capitalize;
+}
+
+.interest-chip:hover {
+  color: var(--color-text-primary);
+  border-color: var(--color-border-default);
+}
+
+.interest-chip.selected {
+  background: var(--color-accent-lime);
+  color: var(--color-text-inverse);
+  border-color: var(--color-accent-lime);
+  font-weight: 600;
+}
+
+/* Results Stack */
+.recommendations-results-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.results-subheading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.rec-section-title {
+  font-size: 1.15rem;
+  color: var(--color-text-primary);
+}
+
+.target-day-picker {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.target-day-label {
+  font-size: 0.8rem;
+  font-family: var(--font-mono);
+  color: var(--color-text-muted);
+}
+
+.target-day-select {
+  padding: 0.3rem 0.6rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--color-border-default);
+  background: var(--color-bg-secondary);
+  color: var(--color-text-primary);
+  font-size: 0.84rem;
+}
+
+.rec-destination-card {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.rec-dest-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.rec-dest-name {
+  font-size: 1.15rem;
+  color: var(--color-text-primary);
+  font-weight: 600;
+}
+
+.rec-match-score {
+  font-size: 0.78rem;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--color-accent-lime);
+  background: var(--color-accent-lime-dim);
+  border: 1px solid rgba(183, 243, 107, 0.3);
+  padding: 0.15rem 0.5rem;
+  border-radius: var(--radius-xs);
+  margin-left: var(--space-2);
+}
+
+/* Why Suggested Box */
+.why-suggested-box {
+  background: var(--color-surface-elevated);
+  border-radius: var(--radius-xs);
+  padding: var(--space-4);
+  border-left: 3px solid var(--color-accent-lime);
+}
+
+.why-title {
+  font-size: 0.76rem;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--color-accent-lime);
+  display: block;
+  margin-bottom: var(--space-2);
+}
+
+.why-list {
+  list-style: none;
+  font-size: 0.84rem;
+  color: var(--color-text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.caveats-row {
+  margin-top: var(--space-2);
+  border-top: 1px dashed var(--color-border-subtle);
+  padding-top: var(--space-2);
+  font-size: 0.8rem;
+  color: var(--color-status-warning);
+}
+
+.caveat-label {
+  font-weight: 600;
+  margin-right: var(--space-2);
+}
+
+/* Recommended Attractions */
+.rec-attractions-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.rec-attr-heading {
+  font-size: 0.84rem;
+  font-family: var(--font-mono);
+  color: var(--color-text-muted);
+}
+
+.rec-attr-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-3);
+}
+
+.rec-attr-card {
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-xs);
+  padding: var(--space-3) var(--space-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.rec-attr-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: 0.74rem;
+  font-family: var(--font-mono);
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+/* Exclusions Box */
+.exclusions-box {
+  background: rgba(248, 113, 113, 0.05);
+  border: 1px solid rgba(248, 113, 113, 0.25);
+  padding: var(--space-4);
+  border-radius: var(--radius-sm);
+}
+
+.exclusions-title {
+  font-size: 0.85rem;
+  font-family: var(--font-mono);
+  color: var(--color-status-error);
+  margin-bottom: var(--space-2);
+}
+
+.exclusion-item {
+  font-size: 0.8rem;
+  color: var(--color-status-error);
+  margin-bottom: 4px;
+}

@@ -1,0 +1,223 @@
+/* TravelTales Photographic Destination Card Styles - Matching Visual Reference */
+.dest-card {
+  position: relative;
+  background: #0D131F;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+}
+
+.dest-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+  border-color: rgba(183, 243, 107, 0.35);
+}
+
+.dest-card:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--color-accent-lime);
+}
+
+.dest-card-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 13;
+  overflow: hidden;
+  background: #131923;
+}
+
+.dest-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  filter: brightness(0.92) contrast(1.04);
+}
+
+.dest-card:hover .dest-card-img {
+  transform: scale(1.06);
+  filter: brightness(0.98);
+}
+
+.dest-img-fallback {
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 50% 30%, #1E293B 0%, #0F172A 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+}
+
+.fallback-city {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.fallback-state {
+  font-size: 0.8rem;
+  color: #94A3B8;
+}
+
+/* Ambient Dark Gradient Bottom Overlay */
+.dest-card-overlay-gradient {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(11, 15, 25, 0.05) 0%,
+    rgba(11, 15, 25, 0.25) 45%,
+    rgba(11, 15, 25, 0.92) 100%
+  );
+  pointer-events: none;
+}
+
+/* Rating Badge Top-Left */
+.dest-card-rating-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 2;
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: var(--radius-full);
+  padding: 0.22rem 0.6rem;
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.rating-star-icon {
+  color: #FBBF24;
+  font-size: 0.85rem;
+}
+
+.rating-num-val {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+
+/* Heart Favorite Circle Button Top-Right */
+.dest-heart-circle-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.dest-heart-circle-btn:hover {
+  background: rgba(30, 41, 59, 0.9);
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: scale(1.1);
+}
+
+.dest-heart-circle-btn.favorited {
+  background: rgba(244, 63, 94, 0.2);
+  border-color: rgba(244, 63, 94, 0.5);
+}
+
+/* Bottom Content Overlay */
+.dest-card-bottom-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 14px 16px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-2);
+  z-index: 2;
+}
+
+.dest-meta-block {
+  display: flex;
+  flex-direction: column;
+}
+
+.dest-title-text {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin: 0 0 2px 0;
+  line-height: 1.2;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.dest-state-text {
+  font-size: 0.8rem;
+  color: #94A3B8;
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.dest-price-tag {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  font-family: var(--font-mono);
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.dest-price-unit {
+  font-size: 0.72rem;
+  color: #94A3B8;
+  font-weight: 500;
+}
+
+/* Circular Arrow Action Button */
+.dest-arrow-circle-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.dest-arrow-circle-btn:hover {
+  background: #B7F36B;
+  border-color: #B7F36B;
+  transform: scale(1.08);
+}
+
+.dest-arrow-circle-btn:hover svg {
+  stroke: #0B0F19;
+}

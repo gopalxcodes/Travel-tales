@@ -1,0 +1,93 @@
+/* TravelTales Minimalist Dark Export Modal Styles */
+.export-modal-card {
+  background: var(--color-surface-elevated);
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-md);
+  max-width: 680px;
+  width: 100%;
+  padding: var(--space-6);
+  box-shadow: var(--shadow-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  color: var(--color-text-primary);
+}
+
+.export-modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.export-modal-title {
+  font-size: 1.25rem;
+  color: var(--color-text-primary);
+  letter-spacing: -0.02em;
+}
+
+.export-modal-sub {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.export-warning-alert {
+  background: rgba(115, 215, 245, 0.08);
+  border: 1px solid rgba(115, 215, 245, 0.25);
+  color: var(--color-accent-blue);
+  padding: 0.45rem 0.8rem;
+  border-radius: var(--radius-xs);
+  font-size: 0.78rem;
+  font-family: var(--font-mono);
+}
+
+.export-options-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--space-4);
+}
+
+.export-option-card {
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-sm);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.export-option-card:hover {
+  border-color: var(--color-border-default);
+}
+
+.export-opt-icon {
+  font-size: 1.8rem;
+  display: block;
+}
+
+.export-option-card h4 {
+  font-size: 1rem;
+  color: var(--color-text-primary);
+}
+
+.export-option-card p {
+  font-size: 0.8rem;
+  color: var(--color-text-secondary);
+  line-height: 1.45;
+  margin-bottom: var(--space-2);
+  flex: 1;
+}
+
+.export-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--color-border-subtle);
+  padding-top: var(--space-4);
+}
+
+.export-footer-disclaimer {
+  font-size: 0.72rem;
+  font-family: var(--font-mono);
+  color: var(--color-text-muted);
+}

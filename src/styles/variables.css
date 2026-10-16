@@ -1,0 +1,151 @@
+/* TravelTales Design System — Luxury Dark Travel-Tech Tokens
+   Awwwards / Framer inspired minimalist aesthetic
+   Predominantly deep obsidian & midnight surfaces with electric lime, hyper violet & cyber blue accents
+*/
+
+:root {
+  /* Surface & Background Hierarchy (Strictly Dark) */
+  --color-bg-primary: #080A0F;        /* Deepest obsidian canvas */
+  --color-bg-secondary: #0D1118;      /* Secondary canvas / section background */
+  --color-surface-elevated: #131923;  /* Cards, modals, sidebars */
+  --color-surface-hover: #19212D;     /* Hovered card/row surface */
+  --color-surface-active: #202A3A;    /* Pressed/selected surface */
+  --color-surface-glass: rgba(13, 17, 24, 0.75); /* Frosted blur overlay */
+  --color-surface-glass-border: rgba(255, 255, 255, 0.08);
+
+  /* Light Surface System (for Trip Planner White Cards & Featured Section) */
+  --color-surface-white: #FFFFFF;
+  --color-surface-light-bg: #F8FAFC;
+  --color-surface-light-hover: #F1F5F9;
+  --color-border-light: #E2E8F0;
+  --color-text-dark-primary: #0F172A;
+  --color-text-dark-secondary: #475569;
+  --color-text-dark-muted: #94A3B8;
+
+  /* Borders & Dividers */
+  --color-border-subtle: #1E2633;     /* Standard hairline borders */
+  --color-border-default: #283241;    /* Interactive borders / input outlines */
+  --color-border-hover: #3E4D63;      /* Highlighted border */
+  --color-border-accent: rgba(183, 243, 107, 0.35); /* Subtle lime accent border */
+
+  /* Editorial & UI Text Hierarchy (WCAG AA Compliant) */
+  --color-text-primary: #F5F7FA;      /* Crisp white for headlines & primary text */
+  --color-text-secondary: #A8B2C2;    /* Slate-grey for subtitles & descriptions */
+  --color-text-muted: #6B788E;        /* Dimmed text for labels, captions & meta */
+  --color-text-disabled: #475366;     /* Disabled state */
+  --color-text-inverse: #080A0F;      /* Dark ink text on light accents (e.g., lime button) */
+
+  /* Curated Accent Palette */
+  /* Primary Action Accent: Electric Lime (#B7F36B) */
+  --color-accent-lime: #B7F36B;
+  --color-accent-lime-hover: #C8F688;
+  --color-accent-lime-dim: rgba(183, 243, 107, 0.12);
+  --color-accent-lime-glow: rgba(183, 243, 107, 0.28);
+
+  /* Secondary Interactive Accent: Hyper Violet (#8B7CFF) */
+  --color-accent-violet: #8B7CFF;
+  --color-accent-violet-hover: #A094FF;
+  --color-accent-violet-dim: rgba(139, 124, 255, 0.14);
+  --color-accent-violet-glow: rgba(139, 124, 255, 0.3);
+
+  /* Cool Accent: Cyber Blue / Cyan (#73D7F5) */
+  --color-accent-blue: #73D7F5;
+  --color-accent-blue-hover: #90E0F7;
+  --color-accent-blue-dim: rgba(115, 215, 245, 0.12);
+  --color-accent-blue-glow: rgba(115, 215, 245, 0.28);
+
+  /* Semantic Status Colors (Strictly Functional) */
+  --color-status-success: #34D399;
+  --color-status-success-dim: rgba(52, 211, 153, 0.14);
+  --color-status-warning: #FBBF24;
+  --color-status-warning-dim: rgba(251, 191, 36, 0.14);
+  --color-status-error: #F87171;
+  --color-status-error-dim: rgba(248, 113, 113, 0.14);
+  --color-status-info: #73D7F5;
+
+  /* Category Signatures (Refined for Dark Interfaces) */
+  --cat-spiritual: #A78BFA;          /* Subtle violet-indigo */
+  --cat-spiritual-bg: rgba(167, 139, 250, 0.14);
+  --cat-adventure: #F472B6;          /* Neon rose/coral accent */
+  --cat-adventure-bg: rgba(244, 114, 182, 0.14);
+  --cat-cultural: #FBBF24;           /* Warm amber-gold */
+  --cat-cultural-bg: rgba(251, 191, 36, 0.14);
+  --cat-nature: #34D399;              /* Mint-emerald */
+  --cat-nature-bg: rgba(52, 211, 153, 0.14);
+  --cat-weekend: #73D7F5;             /* Cool cyan */
+  --cat-weekend-bg: rgba(115, 215, 245, 0.14);
+
+  /* Gradients & Lighting Overlays */
+  --grad-hero-overlay: linear-gradient(180deg, rgba(8, 10, 15, 0.2) 0%, rgba(8, 10, 15, 0.8) 60%, #080A0F 100%);
+  --grad-card-overlay: linear-gradient(180deg, rgba(8, 10, 15, 0) 30%, rgba(8, 10, 15, 0.8) 70%, #131923 100%);
+  --grad-accent-lime-blue: linear-gradient(135deg, #B7F36B 0%, #73D7F5 100%);
+  --grad-accent-violet-lime: linear-gradient(135deg, #8B7CFF 0%, #B7F36B 100%);
+  --grad-surface-subtle: linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 100%);
+  --grad-mesh-ambient: radial-gradient(circle at 50% 0%, rgba(139, 124, 255, 0.08) 0%, transparent 60%);
+
+  /* Backward Compatibility Mappings for Legacy Tokens */
+  --color-bg-cream: var(--color-bg-primary);
+  --color-bg-warm: var(--color-bg-secondary);
+  --color-bg-card: var(--color-surface-elevated);
+  --color-surface-glass-dark: rgba(13, 17, 24, 0.88);
+  --color-border-warm: var(--color-border-subtle);
+  --color-ink-primary: var(--color-text-primary);
+  --color-ink-secondary: var(--color-text-secondary);
+  --color-ink-muted: var(--color-text-muted);
+  --color-ink-inverted: var(--color-text-inverse);
+  --color-coral-primary: var(--color-accent-lime);
+  --color-coral-deep: #9AE449;
+  --color-coral-light: var(--color-accent-lime-dim);
+  --color-emerald-primary: var(--color-accent-lime);
+  --color-emerald-deep: #0D1118;
+  --color-emerald-light: var(--color-accent-lime-dim);
+  --color-purple-primary: var(--color-accent-violet);
+  --color-sky-primary: var(--color-accent-blue);
+  --color-yellow-primary: var(--color-status-warning);
+
+  /* Typography Scale */
+  --font-heading: 'Fraunces', Georgia, -apple-system, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  /* Spacing */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+
+  /* Border Radii (Disciplined, Architectural, No Balloon Pills) */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Shadows & Depth */
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 6px 18px rgba(0, 0, 0, 0.55), 0 2px 6px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 36px rgba(0, 0, 0, 0.7), 0 4px 12px rgba(0, 0, 0, 0.45);
+  --shadow-xl: 0 24px 50px rgba(0, 0, 0, 0.85), 0 8px 20px rgba(0, 0, 0, 0.6);
+  --shadow-glow-lime: 0 0 24px var(--color-accent-lime-glow);
+  --shadow-glow-violet: 0 0 24px var(--color-accent-violet-glow);
+  --shadow-glow-blue: 0 0 24px var(--color-accent-blue-glow);
+
+  /* Focus Ring */
+  --focus-ring: 0 0 0 2px var(--color-bg-primary), 0 0 0 4px var(--color-accent-lime);
+
+  /* Transitions */
+  --transition-fast: 140ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-normal: 240ms cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-smooth: 360ms cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout Container */
+  --container-max: 1280px;
+}
